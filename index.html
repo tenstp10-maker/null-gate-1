@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#05070c">
-<title>NULL GATE · 1.3 MP-4.2</title>
+<title>NULL GATE · 1.3 MP-4.3</title>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a squad briefing on a carrier deck: terse callouts, numbers you trust.
@@ -339,7 +339,7 @@ tr.b td:first-child{color:#7fc0ff}tr.r td:first-child{color:#ff8a6e}tr.me td{bac
  <header class="nhHead">
   <div class="brand"><svg class="emblem" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="emG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe2ff"/><stop offset="1" stop-color="#3d8cff"/></linearGradient></defs>
  <path d="M24 4a20 20 0 1 1-14.1 5.9" fill="none" stroke="url(#emG)" stroke-width="3" stroke-linecap="round"/><path d="M24 4a20 20 0 0 0-8.2 1.8" fill="none" stroke="#ff9a3c" stroke-width="3" stroke-linecap="round"/>
- <path d="M14 32l10-17 10 17h-6l-4-7-4 7z" fill="url(#emG)"/><circle cx="24" cy="36" r="2.2" fill="#ff9a3c"/></svg><div class="logo">NULL GATE<span class="beta">BETA 1.3 MP-4.2</span><small id="sub" data-beta>ECLIPSE · 3 V 3 · OFFLINE</small></div></div>
+ <path d="M14 32l10-17 10 17h-6l-4-7-4 7z" fill="url(#emG)"/><circle cx="24" cy="36" r="2.2" fill="#ff9a3c"/></svg><div class="logo">NULL GATE<span class="beta">BETA 1.3 MP-4.3</span><small id="sub" data-beta>ECLIPSE · 3 V 3 · OFFLINE</small></div></div>
   <ol class="steps" aria-label="Steps"><li data-s="1" role="button" tabindex="0"><b>1</b><span>SELECT MAP &amp; MODE</span></li><i></i><li data-s="2" role="button" tabindex="0"><b>2</b><span>SELECT TEAM</span></li></ol>
   <div class="hIcons">
    <button class="ib" id="rulesBtn" aria-label="How to play" title="How to play"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.4c-.7.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.9" r=".6" fill="currentColor"/></svg></button>
@@ -503,7 +503,7 @@ tr.b td:first-child{color:#7fc0ff}tr.r td:first-child{color:#ff8a6e}tr.me td{bac
  <div class="mrow"><button class="pri" id="bdDone">Done</button><button id="bdReset">Reset to defaults</button></div></div></div>
 
 <!-- RULES -->
-<div id="rules" class="modal hidden"><div><h3>HOW TO PLAY · NULL GATE 1.3 MP-4.2</h3>
+<div id="rules" class="modal hidden"><div><h3>HOW TO PLAY · NULL GATE 1.3 MP-4.3</h3>
  <h4>Win</h4><ul><li>3 vs 3. Pick a map on the home screen: <b>Planets</b>, <b>Arena</b> (the forts) or <b>Core Arena</b>; every mode plays on all three. Your team scores 1 point a second while only your team is inside a live hill. If both teams are inside, nobody scores there.</li><li>First to <b>150</b> wins. At <b>6:00</b> the higher score wins.</li></ul>
  <h4>Every mode</h4><ul><li>Hills circle a body, one lap every 37 s, then move to the next: on Planets, A rock → B gas → C ice; on Arena, the core inside each fort; on Core Arena, the core (A), then beacons B and C. Gold dots trace the live orbit; the gold ring on your screen points to the live hill.</li><li>The live hill has gravity: inside, it carries you along and pulls you to its middle, so you can stop steering and fight. Steer to move or leave.</li><li>When the hill moves on, anyone still inside is slung out along its path.</li><li>Each live hill has a moon and asteroids circling it. Planets, moons and asteroids are solid: they block shots and movement.</li><li>Each team spawns on its home planet (Planets) or its home wall (Arena, Core Arena).</li><li><b>Planets pull on shots.</b> A bolt flying past a planet curves toward it: more the closer it passes and the longer it flies, so Power's 80 m shots bend most. Gas giant B pulls hardest, then rock A, then ice C; moons pull a little. The arena cores and beacons are small but dense, pulling about as hard as rock A. When a planet will bend your shot, a dotted aim arc shows where it goes (red end = it hits the planet). Aim assist and bots allow for the bend too.</li></ul>
  <h4>Eclipse</h4><ul><li>A star lights one side of each planet. For about 14 s of every lap the hill passes through the planet's shadow.</li><li>In shadow the hill scores <b>2 points a second</b>. The orbit dots dim there.</li><li>Enemies in shadow are hidden beyond 15 m, unless they fired in the last second. Bots play by the same rule.</li></ul>
@@ -512,7 +512,7 @@ tr.b td:first-child{color:#7fc0ff}tr.r td:first-child{color:#ff8a6e}tr.me td{bac
  <h4>Getting hit</h4><ul><li>Each hit takes 1 shield cell. A hit with no cells left freezes you.</li><li>Frozen soldiers respawn after 4 s, fully shielded, at the safest spawn on their home planet or wall.</li><li>Cells come back one at a time once you go 3 s without being hit.</li></ul>
  <h4>Specialties</h4><ul><li><b>Shield · Bulwark</b>: 3 shield cells. Slowest, shortest range (34 m).</li><li><b>Speed · Comet</b>: fastest, with a dash. 1 cell, 40 m range.</li><li><b>Power · Lancer</b>: 80 m range, and every hit knocks off a whole shield. Slow to fire, 1 cell.</li></ul>
  <div class="tri"><span>Power beats Shield</span><span>Speed beats Power</span><span>Shield beats Speed</span></div>
- <h4>Controls</h4><ul><li>Left thumb: drag anywhere on the left side to fly where you look.</li><li>Right thumb: drag to look. Hold FIRE to shoot. ▲ / ▼ thrust up and down. DASH (Speed only) bursts forward.</li><li>Keyboard (default): W A S D move forward, back and sideways on the level plane (looking up or down doesn't tilt it). E moves up, C moves down. Mouse to look (click to lock the pointer), click or F to fire, Shift to dash, Esc to pause.</li><li><b>Controls:</b> tap Controls on the home screen or in the pause menu to change any movement, fire or dash binding (keys, mouse buttons or the wheel, two per action), the look speed and invert look. Settings are saved on this device.</li><li><b>Menu:</b> step 1 picks the map and game mode, step 2 your team, specialty, the bots' specialties and difficulty. The icons at the top right open How to play, Maps, HUD, Controls and Sound.</li><li><b>HUD:</b> tap HUD on the home screen, or Customize HUD in the pause menu, to change the crosshair, HUD size and opacity, what the HUD shows, and the touch buttons (size, opacity, left-handed, and drag to move). Settings are saved on this device.</li></ul>
+ <h4>Controls</h4><ul><li>Left thumb: drag anywhere on the left side to fly where you look.</li><li>Right thumb: drag to look. Hold FIRE to shoot. ▲ / ▼ thrust up and down. DASH (Speed only) bursts forward.</li><li>Keyboard (default): W forward, S back, A left, D right, on the level plane (looking up or down doesn't tilt it). E flies up-right and Q up-left at 45°; C flies down-right and Z down-left at 45°. Space goes straight up, X straight down. Mouse to look (click to lock the pointer), click or F to fire, Shift to dash, Esc to pause.</li><li><b>Controls:</b> tap Controls on the home screen or in the pause menu to change any movement, fire or dash binding (keys, mouse buttons or the wheel, two per action), the look speed and invert look. Settings are saved on this device.</li><li><b>Menu:</b> step 1 picks the map and game mode, step 2 your team, specialty, the bots' specialties and difficulty. The icons at the top right open How to play, Maps, HUD, Controls and Sound.</li><li><b>HUD:</b> tap HUD on the home screen, or Customize HUD in the pause menu, to change the crosshair, HUD size and opacity, what the HUD shows, and the touch buttons (size, opacity, left-handed, and drag to move). Settings are saved on this device.</li></ul>
  <div class="mrow"><button class="pri" id="closeRules">Got it</button></div></div></div>
 
 <!-- MAP / WORLD BUILDER IMPORT -->
@@ -1105,12 +1105,12 @@ const XCOL=['#e8eefc','#6dff8a','#5ff3ff','#ffd36a','#ff6bd6','#ff5a4a'];
 let hudP=Object.assign({},HUD_DEF,store.get('ng3-hud')||{});hudP.pos=Object.assign({},hudP.pos||{});
 const saveHud=()=>store.set('ng3-hud',hudP);
 // ---------- key bindings (1.2.5): two slots per action; KeyboardEvent.code (layout-independent), Mouse0–4, WheelUp/WheelDown
-const ACTIONS=[['fwd','Move forward'],['back','Move back'],['left','Move left'],['right','Move right'],['up','Move up'],['down','Move down'],['dash','Dash (Speed)'],['fire','Fire']];
-const BIND_DEF={fwd:['KeyW','ArrowUp'],back:['KeyS','ArrowDown'],left:['KeyA','ArrowLeft'],right:['KeyD','ArrowRight'],up:['KeyE',null],down:['KeyC',null],dash:['ShiftLeft','ShiftRight'],fire:['Mouse0','KeyF']};
+const ACTIONS=[['fwd','Move forward'],['back','Move back'],['left','Move left'],['right','Move right'],['upRight','Up-right (45°)'],['upLeft','Up-left (45°)'],['downRight','Down-right (45°)'],['downLeft','Down-left (45°)'],['up','Straight up'],['down','Straight down'],['dash','Dash (Speed)'],['fire','Fire']];
+const BIND_DEF={fwd:['KeyW','ArrowUp'],back:['KeyS','ArrowDown'],left:['KeyA','ArrowLeft'],right:['KeyD','ArrowRight'],upRight:['KeyE',null],upLeft:['KeyQ',null],downRight:['KeyC',null],downLeft:['KeyZ',null],up:['Space',null],down:['KeyX',null],dash:['ShiftLeft','ShiftRight'],fire:['Mouse0','KeyF']};
 const CTRL_DEF={sens:100,inv:false};
-const loadBinds=()=>{const b=store.get('ng3-binds')||{},o={};for(const[a]of ACTIONS){const v=b[a];o[a]=Array.isArray(v)?[v[0]||null,v[1]||null]:BIND_DEF[a].slice()}return o};
+const loadBinds=()=>{const b=store.get('ng3-binds2')||{},o={};for(const[a]of ACTIONS){const v=b[a];o[a]=Array.isArray(v)?[v[0]||null,v[1]||null]:BIND_DEF[a].slice()}return o};
 let binds=loadBinds(),ctrlP=Object.assign({},CTRL_DEF,store.get('ng3-ctrl')||{});
-const saveBinds=()=>store.set('ng3-binds',binds),saveCtrl=()=>store.set('ng3-ctrl',ctrlP);
+const saveBinds=()=>store.set('ng3-binds2',binds),saveCtrl=()=>store.set('ng3-ctrl',ctrlP);
 let kbMap=null;try{navigator.keyboard&&navigator.keyboard.getLayoutMap&&navigator.keyboard.getLayoutMap().then(m=>{kbMap=m;if(!$('#binds').classList.contains('hidden'))drawBinds()}).catch(()=>{})}catch(e){}
 const KEYNAME={Space:'Space',Enter:'Enter',Tab:'Tab',Backquote:'`',Minus:'-',Equal:'=',BracketLeft:'[',BracketRight:']',Backslash:'\\',Semicolon:';',Quote:"'",Comma:',',Period:'.',Slash:'/',
  ArrowUp:'↑',ArrowDown:'↓',ArrowLeft:'←',ArrowRight:'→',ShiftLeft:'L Shift',ShiftRight:'R Shift',ControlLeft:'L Ctrl',ControlRight:'R Ctrl',AltLeft:'L Alt',AltRight:'R Alt',MetaLeft:'L Cmd',MetaRight:'R Cmd',CapsLock:'Caps Lock',
@@ -1346,8 +1346,10 @@ function readInput(){const f=fwdOf(),r=[Math.cos(yaw),0,Math.sin(yaw)],K=inp.key
  const h=[Math.sin(yaw),0,-Math.cos(yaw)];
  // keys and mouse buttons come from the player's bindings (1.2.5)
  const now=performance.now();for(const c in inp.wheel)if(now>inp.wheel[c]){inp.codes.delete(c);delete inp.wheel[c]}
- const kf=(held('fwd')?1:0)-(held('back')?1:0),ks=(held('right')?1:0)-(held('left')?1:0);
- const vy=(inp.up!=null||held('up')?1:0)-(inp.dn!=null||held('down')?1:0);
+ // diagonals (1.3 MP-4.3): E up-right, Q up-left, C down-right, Z down-left = sideways + vertical together, so alone each flies at 45°
+ const dR=(held('upRight')?1:0)+(held('downRight')?1:0)-(held('upLeft')?1:0)-(held('downLeft')?1:0),dU=(held('upRight')?1:0)+(held('upLeft')?1:0)-(held('downRight')?1:0)-(held('downLeft')?1:0);
+ const kf=(held('fwd')?1:0)-(held('back')?1:0),ks=Math.max(-1,Math.min(1,(held('right')?1:0)-(held('left')?1:0)+dR));
+ const vy=Math.max(-1,Math.min(1,(inp.up!=null||held('up')?1:0)-(inp.dn!=null||held('down')?1:0)+dU));
  let m=V.add(V.add(V.add(V.mul(f,sy),V.mul(r,sx)),V.add(V.mul(h,kf),V.mul(r,ks))),[0,vy,0]);const l=V.len(m);if(l>1)m=V.mul(m,1/l);
  const o={move:m,aim:f,fire:inp.fire!=null||held('fire'),boost:inp.boost};inp.boost=false;return o}
 
